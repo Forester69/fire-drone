@@ -1,5 +1,4 @@
 # Fire Drone
-# Fire Drone
 
 A 3D-printed, fixed-wing drone that detects wildfires early. Built for my Level 3 Extended Project Qualification (EPQ), designed as a software-first platform so the same airframe can carry different detection software.
 
@@ -47,3 +46,4 @@ Wildfires are a serious problem in southern Spain, and a small, cheap aircraft t
 ## Side project
 
 A small plane is being remade in 3D print to learn how printed airframes behave before building the main aircraft.
+<img width="2442" height="2442" alt="image" src="https://github.com/user-attachments/assets/aeb1c202-16fe-4ea9-8faa-ca109d594a93" />
